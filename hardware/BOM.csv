@@ -1,0 +1,24 @@
+Item,Qty,Specification,Used for,Notes
+ESP32 DevKit V1,1,30-pin,Controller,Design estimate
+PCA9685 board,1,"16-channel, I2C",PWM,Design estimate
+MG90-series servo,6 (+1 optional wrist),"Metal gear, 180° positional",Tendon drives and thumb swing,Design estimate
+NEMA 17 stepper,2,"1.5–1.7 A, about 0.45 N·m holding",Joint rotation,Design estimate
+TMC2209 driver,2,Standalone mode,Motor current control,Design estimate
+Worm gear set,1,30:1 (or printed),Elbow,Design estimate
+GT2 pulleys + belt,1 set,"20T, 80T, closed belt to suit",Base,Design estimate
+Turntable bearing,1,"Lazy-susan type, 100–150 mm",Base load support,Design estimate
+608 bearings,2,Elbow pivot,Elbow,Design estimate
+Endstop switches,2,Micro-switch,Home references,Design estimate
+E-stop,1,Latching mushroom switch,Remove actuator power,Design estimate
+12 V PSU,1,5 A,Main rail,Design estimate
+Buck converter 6 V,1,5 A+,Servo rail,Design estimate
+Buck converter 5 V,1,2 A,Logic rail,Design estimate
+Capacitors,"1 × 1000 µF, 2 × 100 µF",25 V,Local bulk storage,Design estimate
+PE braided line,10 m,"0.4 mm, 40 lb",Tendons,Design estimate
+PTFE tube,30 cm,2 mm ID / 4 mm OD,Tendon routing,Design estimate
+M3 × 20 bolts + nyloc nuts,18,Finger joints,Joint pivots,Design estimate
+M2 screws,12,Pulley line clamps,Pulley anchors,Design estimate
+Flex sensors,5,"2.2"" or 4.5"" (glove)",Glove input,Design estimate
+Resistors,5,47 kΩ (flex dividers),Glove dividers,Design estimate
+MyoWare 2.0 (optional),1,EMG,Optional muscle input,Optional
+PLA / PETG filament,~1 kg each,,Printed parts,Design estimate
