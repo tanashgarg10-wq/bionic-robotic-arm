@@ -1,0 +1,5 @@
+pyserial>=3.5,<4
+PyYAML>=6,<7
+# Optional tracker with the legacy Hands API. Use Python 3.10 or 3.11.
+mediapipe==0.10.21
+opencv-contrib-python>=4.9,<4.12
