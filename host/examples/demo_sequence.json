@@ -1,0 +1,18 @@
+[
+  {"cmd":"HOME"},
+  {"cmd":"GESTURE OPEN"},
+  {"cmd":"J0 15"},
+  {"cmd":"J0 5"},
+  {"cmd":"J0 15"},
+  {"cmd":"GESTURE POINT","hold":0.6},
+  {"cmd":"GESTURE PEACE","hold":0.6},
+  {"cmd":"HAND 70 0 0 0 100 60","hold":0.6},
+  {"cmd":"HAND 70 0 0 0 0 60","hold":0.6},
+  {"cmd":"GESTURE OPEN","hold":0.6},
+  {"cmd":"J1 25"},
+  {"cmd":"GESTURE GRIP","hold":0.5},
+  {"cmd":"J1 40"},
+  {"cmd":"J0 30"},
+  {"cmd":"J1 25"},
+  {"cmd":"GESTURE OPEN"}
+]
